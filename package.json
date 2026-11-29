@@ -1,0 +1,16 @@
+{
+  "name": "banana-operation-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "바나나 대작전 - 계정 및 실시간 세계랭킹 서버",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
